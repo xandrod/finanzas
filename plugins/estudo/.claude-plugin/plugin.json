@@ -1,0 +1,5 @@
+{
+  "name": "estudo",
+  "version": "1.0.0",
+  "description": "Converte un libro (PDF ou EPUB) ou un exame de oposición en flashcards e preguntas tipo test por tema e nivel, e cárgaas na app OPE Psiquiatría ou na app Estudo. Úsase SEMPRE con /estudo, cando a mensaxe empece por ESTUDO:, ou cando se pida facer flashcards ou preguntas de estudo."
+}

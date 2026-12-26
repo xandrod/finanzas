@@ -1,0 +1,5 @@
+{
+  "name": "fin",
+  "version": "1.0.0",
+  "description": "Actualiza cada mes as finanzas de Xosé (Santander e Tricount con Marta) na folla «Finanzas Santander» e no panel «Finanzas». Úsase SEMPRE con /fin, FIN: ou ao pedir revisar os movementos do banco."
+}
