@@ -17,7 +17,7 @@ Skill única para dous obxectivos:
 - **Bibliografía só verificada en PubMed** (PMID) ou, se non está indexada, por DOI resolto. O que non se verifique non entra; se o achega Xosé, márcase [SEN VERIFICAR]. Nunca inventar referencias, datos, cifras nin citas textuais. Non atribuír a un artigo nada que non se lese no seu resumo ou texto.
 - **Normas do destino primeiro.** Antes de redactar, buscar as normas vixentes na web oficial e citar a fonte coa data de consulta. Se non se atopan, dicilo e usar ICMJE/Vancouver de forma provisional.
 - **Anonimizar todo o material clínico.** Sen nomes, iniciais reais, datas exactas, localidades pequenas, profesións raras nin outros trazos identificativos; cambiar detalles irrelevantes e avisar. Se chegan datos identificables, deterse e pedir a anonimización.
-- **Comprobado fronte a deducido.** En todo informe, separar o que se comprobou nunha fonte do que se deduce.
+- **Comprobado, deducido ou descoñecido.** Toda afirmación dun informe ou dun borrador leva un destes tres estados: comprobado (lido nunha fonte, con identificador), deducido (razoamento propio a partir de fontes, dicindo de cales) ou descoñecido (non se puido comprobar; dicilo en vez de enchelo). Ver «Evidencia».
 - **Idioma.** Galego normativo por defecto; castelán ou inglés se o destino o pide.
 - **Sen "humanizadores"** nin trucos para ocultar o uso de IA. Ofrecer sempre a declaración de uso de IA segundo ICMJE.
 
@@ -33,6 +33,15 @@ Skill única para dous obxectivos:
 | Plugins Research Desk e Three Pass Research (se están activos) | Comprobación de referencias, crítica tipo revisor, estratexia de busca e PRISMA |
 
 Se un conector non está activo, dicilo e seguir co resto. Xestor de referencias opcional: Zotero (gratuíto). Entregar as referencias novas en .ris para importar.
+
+## Evidencia: o identificador vai antes da afirmación
+
+Para que ningunha frase quede sen apoio, a evidencia escríbese antes que o texto, non despois.
+
+1. **Rexistro de evidencia.** Ao ler as fontes (BIB:, GAP: ou material de Xosé), cada achado útil entra nunha táboa cun identificador estable: `E1`, `E2`... Columnas: ID | referencia (PMID, DOI, NCT ou URL) | cita literal curta do resumo ou do texto (no idioma orixinal) | lugar (resumo, táboa 2, p. 5) | estado (comprobado ou [SEN VERIFICAR]).
+2. **Redactar desde a evidencia.** No borrador de traballo, cada frase con contido factual vai precedida do seu identificador, antes da frase e non ao final: `[E3] A prevalencia de... foi do 12 %.` Se a frase é unha dedución propia, `[DED: E3, E5]`; se non hai apoio, `[?]` e non se afirma. Unha frase sen etiqueta só pode ser de transición ou de estrutura.
+3. **Versión limpa.** A versión para entregar quita as etiquetas e converte os identificadores en citas Vancouver ou no estilo do destino. O borrador etiquetado e a táboa de evidencia gárdanse xunto co traballo (anexo do Doc ou ficheiro aparte), porque son o que se revisa en CHK:.
+4. **Nada fóra do rexistro.** Unha cifra, unha data ou unha atribución que non estea na táboa non entra no texto. Se Xosé achega un dato sen fonte, entra como `[SEN VERIFICAR]` ata que se comprobe.
 
 ## Prefixos
 
@@ -67,7 +76,7 @@ Sen prefixo, deducir a tarefa; se non se pode, preguntar unha soa vez. O fluxo n
 ## BIB: busca e síntese
 
 - Pregunta (PICO) e estratexia: MeSH/DeCS e texto libre, filtros e data da busca.
-- Táboa de evidencia: autor e ano, deseño, mostra, intervención, resultado principal, limitacións, PMID.
+- Táboa de evidencia: ID (`E#`), autor e ano, deseño, mostra, intervención, resultado principal, cita literal, limitacións, PMID. Os identificadores mantéñense nos pasos seguintes (RES:, ART:...).
 - Síntese breve, lagoas e posibles preguntas propias. Referencias en .ris se se piden.
 
 ## RES: resumo para congreso
@@ -103,7 +112,14 @@ Ler como un revisor exixente: pregunta, método, coherencia resultados-conclusi�
 
 ## CHK: comprobación final
 
-Táboa cumpre / non cumpre / revisar: formato, límites (contados por código), seccións, idiomas do resumo, autoría e filiacións, declaracións éticas e de IA, anonimato. Cada referencia: existe en PubMed, metadatos correctos, non retirada, e sustenta de verdade a frase onde se cita.
+Táboa cumpre / non cumpre / revisar: formato, límites (contados por código), seccións, idiomas do resumo, autoría e filiacións, declaracións éticas e de IA, anonimato. Cada referencia: existe en PubMed, metadatos correctos e non retirada.
+
+**Verificación das citas nun contexto novo.** Quen redactou non comproba o que redactou. A comprobación faise cun subaxente (ferramenta Agent) ou, se non hai, nunha conversa nova, ao que só se lle pasan o borrador etiquetado e a táboa de evidencia, sen o razoamento previo. Revisa unha frase cada vez:
+- a cita literal de `E#` existe na fonte (volver ler o resumo ou o texto en PubMed ou PMC);
+- a cita sustenta a frase tal como está escrita, sen esaxerar a forza, a poboación nin a causalidade;
+- as `[DED]` seguen das evidencias que nomean.
+
+Saída: táboa frase | ID | veredicto (sustentada, parcial, non sustentada, cita non atopada) | proposta de corrección. As non sustentadas corríxense ou quítanse antes do envío. En RES: e ART: faise esta mesma verificación antes de entregar a primeira versión completa, non só en CHK:.
 
 ## Fichas de destino
 

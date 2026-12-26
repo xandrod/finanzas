@@ -14,10 +14,19 @@ Esta skill é a única referencia para a estrutura dos documentos. Se algo das i
 ## Como proceder
 
 1. Identificar o documento polo prefixo e ver na táboa «Que leva cada documento» os seus apartados.
-2. Repartir cada dato da fonte no seu apartado do catálogo. Un dato vai nun só sitio.
+2. Repartir cada dato da fonte no seu apartado do catálogo. Un dato vai nun só sitio. Ao repartilo, clasificalo (ver «Consta, inferido ou descoñecido»).
 3. Comprobar unha a unha as condicións dos apartados especiais.
 4. Redactar cada apartado na orde interna e coas fórmulas do catálogo.
-5. Repasar: orde correcta, nada repetido, nada inventado, lista do que falta preparada para as notas.
+5. Repasar: orde correcta, nada repetido, lista do que falta preparada para as notas.
+6. Verificación de orixe, apartado por apartado e frase por frase, antes de entregar: localizar na fonte o fragmento que sustenta cada dato (fármaco, dose, data, diagnóstico, nome, cifra, negación). O que non se atopa quítase do documento. O que se dedujo pero non se le na fonte pasa ás notas como inferido ou quítase. Esta verificación é interna: non se mostra.
+
+## Consta, inferido ou descoñecido
+
+Cada dato do documento está nun destes tres estados:
+
+- **Consta.** Está na fonte, literal ou parafraseado sen cambiar o sentido. Vai ao documento.
+- **Inferido.** Non está escrito na fonte, pero dedúcese dela: unha duración calculada a partir de datas, unha data aproximada («hai uns dous anos» → ano concreto), un código CIE-10 escollido polo cadro descrito, unha dose total sumada, un interlocutor reasignado por diarización, un dato tomado dunha fonte e non doutra que o contradí. Vai ao documento só se é imprescindible para que se entenda e se a dedución é segura; e sempre se lista nas notas, no punto «Inferido», con de onde se tirou. O código CIE-10 do XUÍZO e do DIAGNÓSTICO non se lista se o diagnóstico consta na fonte; si se o escolleu Claude.
+- **Descoñecido.** Non consta e non se pode deducir con seguridade. Non se escribe nin se completa con suposicións: o apartado omítese e anótase en «Falta».
 
 ## Regras transversais
 
@@ -70,9 +79,10 @@ Estas regras son as mesmas en todas as skills clínicas da consulta (psq, pau). 
 Sempre nesta orde, e só os puntos que teñan contido:
 
 1. Falta: apartados do documento sen datos nas fontes, e datos de constancia obrigatoria no exame mental que non consta que se explorasen (sobre todo a ideación suicida).
-2. Diferencial: no INI, exhaustivo, con códigos CIE-10 aceptados e rexeitados e o motivo de cada un; en URX e INT, breve.
-3. Discrepancias entre fontes (doses, diagnósticos, datas, eventos). Non resolvelas en silencio dentro do documento.
-4. Seguridade: interaccións, risco de QTc, monitorización pendente, incoherencias farmacolóxicas.
+2. Inferido: cada dato do documento que non se le literalmente na fonte, cunha liña cada un: apartado, dato e de onde se deduciu («HISTORIA ACTUAL: inicio en 2024, calculado a partir de "hai uns dous anos" na consulta de enfermaría»). Se non hai ningún, omitir o punto.
+3. Diferencial: no INI, exhaustivo, con códigos CIE-10 aceptados e rexeitados e o motivo de cada un; en URX e INT, breve.
+4. Discrepancias entre fontes (doses, diagnósticos, datas, eventos). Non resolvelas en silencio dentro do documento.
+5. Seguridade: interaccións, risco de QTc, monitorización pendente, incoherencias farmacolóxicas.
 
 ## Formato
 

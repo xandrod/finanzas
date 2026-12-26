@@ -1,5 +1,5 @@
 {
   "name": "inv",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Colabora en artigos, resumos, pósteres e simposios de saúde mental e busca baleiros na literatura ou en congresos e revistas. Úsase con /inv ou RES:, POS:, SIM:, ART:, GAP:, BIB:, REV:, CHK:."
 }
