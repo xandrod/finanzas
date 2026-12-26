@@ -1,0 +1,5 @@
+{
+  "name": "psq",
+  "version": "1.0.0",
+  "description": "Xera documentación clínica psiquiátrica da USM de Vilagarcía a partir de material en bruto: seguimento (SEG), avaliación inicial (INI), urxencias (URX), interconsulta (INT), informe formal (INF) e consulta farmacolóxica (FAR). Úsase con /psq ou con calquera deses prefixos."
+}
